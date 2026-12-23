@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "clipvisuals",
+  "version": "1.0.0",
+  "name": "ClipVisuals",
+  "description": "Client-side visuals for recording videos",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.clipvisuals.ClipVisuals"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
